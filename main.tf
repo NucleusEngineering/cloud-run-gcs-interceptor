@@ -22,7 +22,7 @@ variable "project_id" {
 
 variable "region" {
   type        = string
-  default     = "us-central1"
+  default     = "europe-west10"
   description = "The region where Cloud Run and GCS buckets will be located."
 }
 

@@ -9,7 +9,7 @@ This document provides a detailed cost estimation for the Cloud Run Image Resizi
 * **Total Egress Data (Internet)**: ~5,000 GB (5 TB) per month.
 * **Average Resize Processing Time**: 300ms (0.3 seconds) per cache miss.
 * **Cloud Run Configuration**: 1 vCPU, 512 MiB RAM.
-* **Region**: `us-central1` (pricing tier).
+* **Region**: `europe-west10` (pricing tier).
 
 ---
 

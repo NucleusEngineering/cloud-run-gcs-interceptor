@@ -56,7 +56,7 @@ if [ -z "$GCP_PROJECT" ]; then
     exit 1
 fi
 
-REGION="us-central1"
+REGION="europe-west10"
 REPO_NAME="cloud-intercept-repo"
 IMAGE_NAME="image-proxy"
 TAG="latest"
