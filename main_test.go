@@ -1,3 +1,17 @@
+// Copyright 2024 Google LLC
+
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+
+// 		https://www.apache.org/licenses/LICENSE-2.0
+
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
 package main
 
 import (
@@ -10,12 +24,12 @@ import (
 
 func TestParseResizeRequest(t *testing.T) {
 	tests := []struct {
-		name         string
-		objectKey    string
-		wantBaseKey  string
-		wantSize     int
-		wantExt      string
-		wantOk       bool
+		name        string
+		objectKey   string
+		wantBaseKey string
+		wantSize    int
+		wantExt     string
+		wantOk      bool
 	}{
 		{
 			name:        "Valid PNG 64x64",
@@ -42,24 +56,24 @@ func TestParseResizeRequest(t *testing.T) {
 			wantOk:      true,
 		},
 		{
-			name:        "Invalid Size 100x100",
-			objectKey:   "pic_100x100.png",
-			wantOk:      false,
+			name:      "Invalid Size 100x100",
+			objectKey: "pic_100x100.png",
+			wantOk:    false,
 		},
 		{
-			name:        "Non-square size 64x128",
-			objectKey:   "pic_64x128.png",
-			wantOk:      false,
+			name:      "Non-square size 64x128",
+			objectKey: "pic_64x128.png",
+			wantOk:    false,
 		},
 		{
-			name:        "Unsupported Format gif",
-			objectKey:   "pic_64x64.gif",
-			wantOk:      false,
+			name:      "Unsupported Format gif",
+			objectKey: "pic_64x64.gif",
+			wantOk:    false,
 		},
 		{
-			name:        "No pattern",
-			objectKey:   "pic.png",
-			wantOk:      false,
+			name:      "No pattern",
+			objectKey: "pic.png",
+			wantOk:    false,
 		},
 	}
 
